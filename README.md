@@ -36,3 +36,7 @@ Built for Google Colab. The notebooks mount Google Drive and read cleaned data a
 ## Author
 
 Muhammad Zain Mushtaq — BS Information Technology, Bahauddin Zakariya University, Multan. zainmushtaq5439@gmail.com
+
+## Also in this repository
+
+- `gallstone-paper/` — Gallstone Prediction Paper (NHANES final, sent to supervisor Sana Iftikhar 13 Nov 2026): manuscript PDF/DOCX + complete project ZIP.
