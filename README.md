@@ -40,3 +40,9 @@ Muhammad Zain Mushtaq — BS Information Technology, Bahauddin Zakariya Universi
 ## Also in this repository
 
 - `gallstone-paper/` — Gallstone Prediction Paper (NHANES final, sent to supervisor Sana Iftikhar 13 Nov 2026): manuscript PDF/DOCX + complete project ZIP.
+
+---
+
+**Author:** Muhammad Zain Mushtaq — AI/ML Engineer & Data Scientist, Multan, Pakistan
+
+**Portfolio:** [zainmushtaq9.github.io](https://zainmushtaq9.github.io/) · **Project page:** [Zero Trust Network Scoring](https://zainmushtaq9.github.io/projects/zero-trust-network-scoring.html) · **LinkedIn:** [Muhammad Zain Mushtaq](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
