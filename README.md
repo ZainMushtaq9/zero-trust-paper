@@ -47,4 +47,4 @@ Muhammad Zain Mushtaq — BS Information Technology, Bahauddin Zakariya Universi
 
 **Portfolio:** [zainmushtaq9.github.io](https://zainmushtaq9.github.io/) · **Project page:** [Zero Trust Network Scoring](https://zainmushtaq9.github.io/projects/zero-trust-network-scoring.html) · **LinkedIn:** [Muhammad Zain Mushtaq](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
 
-**Free tools:** [CreatorToolbox](https://zainmushtaq9.github.io/creator-toolbox/) — 60 free online tools for creators, no sign-up
+**Free tools:** [CreatorToolbox](https://zainmushtaq9.github.io/creator-toolbox/) — 65 free online tools for creators, no sign-up
